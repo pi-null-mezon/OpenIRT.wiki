@@ -4,10 +4,10 @@
 
 1) запоминание изображения объекта:
 ````
-oirtcli -iimagefilename.jpg(png) -l"labe info" -t1
+**oirtcli -iimagefilename.jpg(png) -l"labe info" -t1**
 
 Пример:
-oirtcli -i"../Фотография модели.jpg" -l"Кейт Аптон" -t1
+*oirtcli -i"../Фотография модели.jpg" -l"Кейт Аптон" -t1*
 ```` 
 
 
