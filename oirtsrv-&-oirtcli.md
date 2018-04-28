@@ -3,8 +3,8 @@
 В настоящее время приложениями *oirtsrv* и *oirtcli* поддерживаются следующие функции OpenIRT API:
 
 1) запоминание изображения объекта:
-````
-**oirtcli -iimagefilename.jpg(png) -l"labe info" -t1**
+````bash
+oirtcli -iimagefilename.jpg(png) -l"labe info" -t1
 
 Пример:
 *oirtcli -i"../Фотография модели.jpg" -l"Кейт Аптон" -t1*
